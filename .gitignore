@@ -1,0 +1,16 @@
+# Build
+build/
+dist/*.jar
+
+# Vendor / download jars (rebuild locally)
+lib/
+*.jar
+!patches/**/*.jar
+
+# OS / IDE
+.DS_Store
+*.class
+*.log
+.idea/
+*.iml
+.vscode/

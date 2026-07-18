@@ -1,0 +1,37 @@
+name: MurderMystery
+main: plugily.projects.murdermystery.Main
+authors: [PlugilyProjects, Tigerpanzer_02, Genesi]
+version: 2.1.8-genesi
+api-version: '26.1'
+description: Murder Mystery minigame for Paper 26.1.2+ — data under GenesiCore/games/MurderMystery
+depend: [GenesiGamesApi]
+softdepend: [GenesiCore, CorpseReborn, PlaceholderAPI, Parties, Spigot-Party-API-PAF, PartyAndFriends, ViaVersion, ProtocolSupport, Vault]
+
+commands:
+  MurderMystery:
+    description: MurderMystery Commands
+    usage: "§6Correct usage: /murdermystery [option]"
+    aliases: [mm, murder]
+  MurderMysteryAdmin:
+    description: MurderMysteryAdmin commands
+    usage: "§6Correct usage: /murdermysterya [option]"
+    aliases: [mma, murderadmin]
+
+permissions:
+  murdermystery.admin.*:
+    default: op
+    children:
+      murdermystery.updatenotify: true
+      murdermystery.admin: true
+      murdermystery.admin.setup: true
+      murdermystery.admin.delete: true
+      murdermystery.admin.list: true
+      murdermystery.admin.spychat: true
+      murdermystery.admin.stopgame: true
+      murdermystery.admin.forcestart: true
+      murdermystery.admin.addsign: true
+      murdermystery.admin.clear: true
+      murdermystery.admin.sign.create: true
+      murdermystery.admin.sign.break: true
+      murdermystery.admin.reload: true
+      murdermystery.command.override: true
